@@ -30160,6 +30160,186 @@
           }
         }
       }
+    },
+    "Steam and Dock": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steam 与 Dock"
+          }
+        }
+      }
+    },
+    "EA app": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EA 应用"
+          }
+        }
+      }
+    },
+    "Runtimes": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行库"
+          }
+        }
+      }
+    },
+    "Memory and sync": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内存与同步"
+          }
+        }
+      }
+    },
+    "Pointer and touch": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指针与触控"
+          }
+        }
+      }
+    },
+    "Saves and backups": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存档与备份"
+          }
+        }
+      }
+    },
+    "Getting games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "获取游戏"
+          }
+        }
+      }
+    },
+    "Running games": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行游戏"
+          }
+        }
+      }
+    },
+    "Every option Madeira reads from madeira.cfg, by subsystem.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按子系统列出 Madeira 从 madeira.cfg 读取的所有选项。"
+          }
+        }
+      }
+    },
+    "Touch control buttons": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "触控按钮样式"
+          }
+        }
+      }
+    },
+    "Glass is the system's Liquid Glass. Solid draws each button as a plain opaque disc; a game's Opacity slider still fades them.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "玻璃样式使用系统的 Liquid Glass。实心样式会将每个按钮显示为不透明圆盘；游戏中的“不透明度”滑块仍可调整按钮透明度。"
+          }
+        }
+      }
+    },
+    "Done editing controls": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已完成控件编辑"
+          }
+        }
+      }
+    },
+    "Many Windows games are built with Microsoft Visual C++ and need its 2015-2022 runtime. Madeira downloads Microsoft's own installers and takes the runtime out of them, for 64-bit and 32-bit games alike. Games find it at their next start.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "许多 Windows 游戏使用 Microsoft Visual C++ 构建，需要安装 2015–2022 运行库。Madeira 会下载微软官方安装程序并从中提取运行库，同时支持 64 位和 32 位游戏。游戏将在下次启动时使用该运行库。"
+          }
+        }
+      }
+    },
+    "The Visual C++ 2015-2022 runtime is installed.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visual C++ 2015–2022 运行库已安装。"
+          }
+        }
+      }
+    },
+    "Settings › Visual C++ runtimes installs Microsoft's runtime again, or removes it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在“设置 › Visual C++ 运行库”中可以重新安装或移除此运行库。"
+          }
+        }
+      }
+    },
+    "Downloads from PCs on this network": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从此网络中的电脑下载"
+          }
+        }
+      }
+    },
+    "PC address": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电脑地址"
+          }
+        }
+      }
+    },
+    "Game language: the language Steam downloads install, and the one Steam tells the game to use. A game without it gets English. Installed games keep their language until you choose Download in their page.\n\nDownloads from PCs on this network: a game's download comes first from a PC on the same network whose Steam has it installed and up to date, through Steam's local network game transfers (Steam on the PC: same account, Settings › Downloads › Game file transfer over local network on, no download or game running). Anything the PC does not have comes from Steam's servers. Madeira finds the PC through Steam and shows up in the account's devices as \"Madeira\". PC address: only when the PC is not found; its IP address on this network.\n\nMadeira keeps a Steam sign-in token in this device's Keychain, for this device only. Signing out removes it.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "游戏语言：Steam 下载并安装游戏时使用的语言，也是 Steam 告知游戏使用的语言。如果游戏没有对应语言，则使用英语。已安装的游戏会保留当前语言，直到你在游戏页面选择“下载”重新下载。\n\n从此网络中的电脑下载：优先通过 Steam 局域网游戏文件传输，从同一网络中已安装该游戏且版本为最新的电脑下载。电脑上的 Steam 需要登录同一账号，并在“设置 › 下载 › 通过本地网络传输游戏文件”中启用此功能，同时不能正在下载或运行游戏。电脑没有的文件会从 Steam 服务器下载。Madeira 会通过 Steam 查找电脑，并在账号设备列表中显示为“Madeira”。电脑地址：仅在自动找不到电脑时填写该电脑在此网络中的 IP 地址。\n\nMadeira 会将 Steam 登录令牌保存在本设备的钥匙串中，仅供本设备使用。退出登录后会移除该令牌。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
